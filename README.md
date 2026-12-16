@@ -1,3 +1,5 @@
+Moved to https://github.com/ahmadishamulayadyakmal/steel-defect-detection/tree/main/segmentation_fixture
+
 # Surface-defect detection on a hot-rolling line (C06)
 
 ## Industrial problem
